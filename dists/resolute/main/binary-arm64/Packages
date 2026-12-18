@@ -1,0 +1,1387 @@
+Package: gir1.2-mutter-18
+Source: mutter
+Version: 50.1-0ubuntu2.6+t510.2
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 549
+Depends: libmutter-18-0 (= 50.1-0ubuntu2.6+t510.2), gir1.2-atk-1.0, gir1.2-gdesktopenums-3.0 (>= 50~alpha), gir1.2-gio-2.0, gir1.2-gl-1.0, gir1.2-gobject-2.0, gir1.2-graphene-1.0, gir1.2-pango-1.0, gir1.2-xfixes-4.0, gir1.2-xlib-2.0
+Filename: pool/main/g/gir1.2-mutter-18/gir1.2-mutter-18_50.1-0ubuntu2.6+t510.2_arm64.deb
+Size: 158412
+MD5sum: 62a2584d3e4002d2adb12c7a8ab2206f
+SHA1: a7dd865adbadf531b9bfb461dcfe05f66f6df0ee
+SHA256: 42a6443cb75746358824bd384e0d3c5fbd0f0a6261d907deb7448cbb9e53d002
+Section: introspection
+Priority: optional
+Multi-Arch: same
+Homepage: https://mutter.gnome.org/
+Description: GObject introspection data for Mutter
+ Mutter is a Wayland display server and X11 window manager and
+ compositor library. It contains functionality related to, among other
+ things, window management, window compositing, focus tracking, workspace
+ management, keybindings and monitor configuration.
+ .
+ Internally it uses a fork of Cogl, a hardware acceleration abstraction
+ library used to simplify usage of OpenGL pipelines, as well as a fork
+ of Clutter, a scene graph and user interface toolkit.
+ .
+ This package contains the GObject introspection data which may be
+ used to generate dynamic bindings.
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+
+Package: gnome-control-center
+Version: 1:50.3-0ubuntu0.3+t510.1
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 4869
+Depends: accountsservice (>= 23.11.69), colord, desktop-file-utils, gnome-control-center-data (<< 1:51~), gnome-control-center-data (>= 1:50.3-0ubuntu0.3+t510.1), gnome-desktop3-data, gnome-online-accounts (>= 3.51.0), gnome-settings-daemon (>= 48~rc), gsettings-desktop-schemas (>= 50~alpha), heif-gdk-pixbuf, heif-thumbnailer, language-selector-gnome (>= 0.179~), libjxl-gdk-pixbuf, mutter-common (>= 47), tecla (>= 47), upower, webp-pixbuf-loader, whoopsie-preferences, libaccountsservice0 (>= 23.13.9), libadwaita-1-0 (>= 1.8~alpha), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcolord-gtk4-1t64 (>= 0.1.24), libcolord2 (>= 1.4.3), libcups2t64 (>= 1.7.0), libdrm2 (>= 2.4.3), libepoxy0 (>= 1.0), libfontconfig1 (>= 2.12.6), libgcr-4-4 (>= 3.8.0), libgdk-pixbuf-2.0-0 (>= 2.30.1), libglib2.0-0t64 (>= 2.83.0), libgnome-bg-4-2t64 (>= 3.27.90), libgnome-bluetooth-ui-3.0-13 (>= 42~beta), libgnome-desktop-4-2t64 (>= 3.33.4), libgnutls30t64 (>= 3.7.0), libgoa-1.0-0b (>= 3.51.0), libgoa-backend-1.0-2 (>= 3.51.0), libgraphene-1.0-0 (>= 1.5.4), libgsound0t64 (>= 1.0.1), libgtk-4-1 (>= 4.21), libgtop-2.0-11 (>= 2.22.3), libgudev-1.0-0 (>= 146), libibus-1.0-5 (>= 1.5.2), libinsights0 (>= 0.8.1), libjson-glib-1.0-0 (>= 1.5.2), libkrb5-3 (>= 1.8+dfsg), libmalcontent-0-0 (>= 0.14~alpha), libmm-glib0 (>= 1.16.6), libnm0 (>= 1.52.0), libnma-gtk4-0 (>= 1.10.2), libpango-1.0-0 (>= 1.37.2), libpolkit-gobject-1-0 (>= 0.99), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libpwquality1 (>= 1.1.0), libsecret-1-0 (>= 0.7), libsmbclient0 (>= 2:4.0.3+dfsg1), libsoup-3.0-0 (>= 3.0.3), libudisks2-0 (>= 2.0.0), libupower-glib3 (>= 1.90.6), libwacom9 (>= 2.0.0), libwayland-client0 (>= 1.20.0), libwhoopsie-preferences0 (>= 0.9), libx11-6, libxml2-16 (>= 2.14.1)
+Recommends: cracklib-runtime, cups-pk-helper, fwupd, gnome-bluetooth-sendto, gnome-control-center-faces, gnome-remote-desktop (>= 47), gnome-user-docs, ibus, iso-codes, libcanberra-pulse, libspa-0.2-bluetooth | pulseaudio-module-bluetooth, mobile-broadband-provider-info, nm-connection-editor | network-manager-gnome (<< 1.36.0-3~), polkitd, power-profiles-daemon, rygel | rygel-tracker, system-config-printer-common
+Suggests: gnome-software | gnome-packagekit, gnome-user-share, gstreamer1.0-plugins-good (>= 1.18.0), malcontent-gui, realmd
+Breaks: gnome-remote-desktop (<< 42), gnome-shell (<< 49)
+Filename: pool/main/g/gnome-control-center/gnome-control-center_50.3-0ubuntu0.3+t510.1_arm64.deb
+Size: 1796036
+MD5sum: 95053c569ba70c0f1eacbb3b71c7cd90
+SHA1: 5fd212e107a5d97517e444899216f69977f32a8a
+SHA256: e91a0620caf19d7b1a09028c7b2aa59d802f030cb707542b4aa9967e6b3459f9
+Section: gnome
+Priority: optional
+Description: utilities to configure the GNOME desktop
+ This package contains configuration applets for the GNOME desktop,
+ allowing to set accessibility configuration, desktop fonts, keyboard
+ and mouse properties, sound setup, desktop theme and background, user
+ interface properties, screen resolution, and other GNOME parameters.
+ .
+ It also contains a front end to these applets, which can also be
+ accessed with the GNOME panel or the Nautilus file manager.
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+
+Package: gnome-control-center-data
+Source: gnome-control-center
+Version: 1:50.3-0ubuntu0.3+t510.1
+Architecture: all
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 18136
+Depends: dconf-gsettings-backend | gsettings-backend
+Filename: pool/main/g/gnome-control-center-data/gnome-control-center-data_50.3-0ubuntu0.3+t510.1_all.deb
+Size: 2987726
+MD5sum: 177f3f3ff04e8eeec4e4cedea05792ed
+SHA1: bb4c1c73eab0b436e18922f10164abfe2021a3cd
+SHA256: d85b8eacb6c6bb698db13efc6caaf136430adf82f1512b771dfd70a1c7bdd7ee
+Section: gnome
+Priority: optional
+Multi-Arch: foreign
+Description: configuration applets for GNOME - data files
+ This package contains data files (icons, pixmaps, locales files) needed by
+ the configuration applets in the gnome-control-center package.
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+
+Package: gnome-snapshot
+Version: 50.0-0ubuntu1+t510.3
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 4418
+Depends: gstreamer1.0-gl, gstreamer1.0-gtk4 (>= 0.14), gstreamer1.0-libcamera, gstreamer1.0-pipewire, gstreamer1.0-plugins-extra, pipewire, xdg-desktop-portal-gnome | xdg-desktop-portal-backend, dconf-gsettings-backend | gsettings-backend, libadwaita-1-0 (>= 1.8~alpha), libc6 (>= 2.43), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.75), libglycin-2-0 (>= 2.0~beta), libglycin-gtk4-2-0 (>= 2.0~beta), libgraphene-1.0-0 (>= 1.5.4), libgstreamer-plugins-base1.0-0 (>= 1.20.0), libgstreamer1.0-0 (>= 1.20.0), libgtk-4-1 (>= 4.18), libjpeg8 (>= 8c), libpango-1.0-0 (>= 1.14.0)
+Recommends: libcamera-ipa, libspa-0.2-libcamera
+Provides: snapshot (= 50.0-0ubuntu1+t510.3)
+Filename: pool/main/g/gnome-snapshot/gnome-snapshot_50.0-0ubuntu1+t510.3_arm64.deb
+Size: 1471788
+MD5sum: 00c2371f65f73cf0a2be6596f8bb004c
+SHA1: 843d625264513bda5c728cd550817a16a7cb8623
+SHA256: 4bba082b24f971a350b44d02ef2f192a738c27d3c902d8a71003af7fe4d66b88
+Section: gnome
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://gitlab.gnome.org/GNOME/snapshot
+Description: Take pictures and videos from your webcam
+ snapshot is an app that allows you to take pictures and videos
+ with your system's camera. It became GNOME's default webcam app
+ in GNOME 45. Furthermore, it allows for scanning and decoding of QR
+ codes.
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+
+Package: libcamera-ipa
+Source: libcamera
+Version: 0.7.0-1ubuntu2+t510.5
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 6103
+Depends: libc6 (>= 2.38), libcamera0.7 (>= 0.7.0-1ubuntu2+t510.5), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 14)
+Breaks: libcamera0 (<< 0.0.3-1~)
+Replaces: libcamera0 (<< 0.0.3-1~)
+Filename: pool/main/l/libcamera-ipa/libcamera-ipa_0.7.0-1ubuntu2+t510.5_arm64.deb
+Size: 77532
+MD5sum: 37cdf3dbb5544ac43859ec9350425aae
+SHA1: 62d1a6d9c52d52fc48cd05d6f85ab5276c4cf765
+SHA256: 356a70e4f30e85dd91a90b4a738bf8b4deb61fdb2f8d01969d9616d988e826d1
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://libcamera.org/
+Description: complex camera support library (IPA modules)
+ libcamera is a complex camera support library which handles low-level
+ control of the camera devices, providing a unified higher-level
+ programming interface to the applications.
+ .
+ This package contains the libcamera IPA (Image Processing Algorithms) modules.
+Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+
+Package: libcamera-ipa
+Source: libcamera
+Version: 0.7.0-1ubuntu2+t510.6
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 6103
+Depends: libc6 (>= 2.38), libcamera0.7 (>= 0.7.0-1ubuntu2+t510.6), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 14)
+Breaks: libcamera0 (<< 0.0.3-1~)
+Replaces: libcamera0 (<< 0.0.3-1~)
+Filename: pool/main/l/libcamera-ipa/libcamera-ipa_0.7.0-1ubuntu2+t510.6_arm64.deb
+Size: 78408
+MD5sum: 97f5e9b0e98d52be729193fc957478b8
+SHA1: 5cb6dfd8a5391e7b8a818daf2a0abc7bfef3422c
+SHA256: 2c596b1904347c30f93f57df3b7e3eccb073dd81b4945b2c40db3ffcef952314
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://libcamera.org/
+Description: complex camera support library (IPA modules)
+ libcamera is a complex camera support library which handles low-level
+ control of the camera devices, providing a unified higher-level
+ programming interface to the applications.
+ .
+ This package contains the libcamera IPA (Image Processing Algorithms) modules.
+Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+
+Package: libcamera-ipa
+Source: libcamera
+Version: 0.7.0-1ubuntu2+t510.8
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 6103
+Depends: libc6 (>= 2.38), libcamera0.7 (>= 0.7.0-1ubuntu2+t510.8), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 14)
+Breaks: libcamera0 (<< 0.0.3-1~)
+Replaces: libcamera0 (<< 0.0.3-1~)
+Filename: pool/main/l/libcamera-ipa/libcamera-ipa_0.7.0-1ubuntu2+t510.8_arm64.deb
+Size: 89968
+MD5sum: d9a8adf646f7565ba59a93949fc8a973
+SHA1: 92e0156748cd462b3880541e02abac6be941a870
+SHA256: 5daf4b711f940977a7e88b4b57890870882bd4a1d5575eb192ce05784a372eff
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://libcamera.org/
+Description: complex camera support library (IPA modules)
+ libcamera is a complex camera support library which handles low-level
+ control of the camera devices, providing a unified higher-level
+ programming interface to the applications.
+ .
+ This package contains the libcamera IPA (Image Processing Algorithms) modules.
+Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+
+Package: libcamera0.7
+Source: libcamera
+Version: 0.7.0-1ubuntu2+t510.5
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 2445
+Depends: libc6 (>= 2.38), libegl1, libgcc-s1 (>= 3.3.1), libgles2, libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libudev1 (>= 183), libyaml-0-2
+Recommends: libcamera-ipa (= 0.7.0-1ubuntu2)
+Breaks: libcamera0 (<< 0.0.3-1~)
+Replaces: libcamera0 (<< 0.0.3-1~)
+Filename: pool/main/l/libcamera0.7/libcamera0.7_0.7.0-1ubuntu2+t510.5_arm64.deb
+Size: 616090
+MD5sum: 00ef3ce30dbfa277ad6c098d32d4dfce
+SHA1: 4cec28b0abc36b9db2ebcc2a8ed8729a40e15c73
+SHA256: c349fd1e388fabf25f03b2881930df86b84e0b2888fa2b51fad34361cd340f94
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://libcamera.org/
+Description: complex camera support library
+ libcamera is a complex camera support library which handles low-level
+ control of the camera devices, providing a unified higher-level
+ programming interface to the applications.
+Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+
+Package: libcamera0.7
+Source: libcamera
+Version: 0.7.0-1ubuntu2+t510.6
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 2445
+Depends: libc6 (>= 2.38), libegl1, libgcc-s1 (>= 3.3.1), libgles2, libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libudev1 (>= 183), libyaml-0-2
+Recommends: libcamera-ipa (= 0.7.0-1ubuntu2)
+Breaks: libcamera0 (<< 0.0.3-1~)
+Replaces: libcamera0 (<< 0.0.3-1~)
+Filename: pool/main/l/libcamera0.7/libcamera0.7_0.7.0-1ubuntu2+t510.6_arm64.deb
+Size: 616940
+MD5sum: d4f8cbc4376bf70b214f6c70018f5e14
+SHA1: ff29bbe8c61d90db62fb0a7750d5b8821a444a17
+SHA256: 1276ea3c95309960f1dbdd2a220a84f7c6169b121f800f4c6ebb6a0bde68c909
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://libcamera.org/
+Description: complex camera support library
+ libcamera is a complex camera support library which handles low-level
+ control of the camera devices, providing a unified higher-level
+ programming interface to the applications.
+Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+
+Package: libcamera0.7
+Source: libcamera
+Version: 0.7.0-1ubuntu2+t510.8
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 2445
+Depends: libc6 (>= 2.38), libegl1, libgcc-s1 (>= 3.3.1), libgles2, libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libudev1 (>= 183), libyaml-0-2
+Recommends: libcamera-ipa (= 0.7.0-1ubuntu2)
+Breaks: libcamera0 (<< 0.0.3-1~)
+Replaces: libcamera0 (<< 0.0.3-1~)
+Filename: pool/main/l/libcamera0.7/libcamera0.7_0.7.0-1ubuntu2+t510.8_arm64.deb
+Size: 636298
+MD5sum: 7b737ddeecf0dddeb50e7f2681f4ac6a
+SHA1: 4bcccd45e1c16f786e38dc1f622929d1cbdc73ae
+SHA256: 4685c41ed36f8562829029970534ed82749f4eec9b7a4e51a387cff4bc2d5794
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://libcamera.org/
+Description: complex camera support library
+ libcamera is a complex camera support library which handles low-level
+ control of the camera devices, providing a unified higher-level
+ programming interface to the applications.
+Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+
+Package: libegl-mesa0
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.1
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 435
+Depends: libgbm1 (= 26.2.4-1ubuntu1~26.04.1+t510.1), mesa-libgallium (= 26.2.4-1ubuntu1~26.04.1+t510.1), libc6 (>= 2.38), libdrm2 (>= 2.4.134-3~), libexpat1 (>= 2.0.1), libwayland-client0 (>= 1.24.0), libx11-6, libx11-xcb1, libxcb-dri3-0 (>= 1.13), libxcb-present0, libxcb-randr0 (>= 1.3), libxcb-shm0, libxcb-xfixes0, libxcb1 (>= 1.6)
+Provides: libegl-vendor
+Filename: pool/main/l/libegl-mesa0/libegl-mesa0_26.2.4-1ubuntu1~26.04.1+t510.1_arm64.deb
+Size: 107940
+MD5sum: c9348cab10602cc80b4591bb7bcd7e65
+SHA1: 73837e9b7004729aefc78b66650e88ea190faac2
+SHA256: 787eb8a2e7247199b5ddd522392e90e563fe0929191fe9c63f29eca5b2b04660
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: free implementation of the EGL API -- Mesa vendor library (SM-T510: G71 derivatives)
+ This package contains the EGL native platform graphics interface library.
+ EGL provides a platform-agnostic mechanism for creating rendering surfaces
+ for use with other graphics libraries, such as OpenGL|ES.
+ .
+ This package contains the Mesa vendor library for EGL.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: libegl-mesa0
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.3
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 435
+Depends: libgbm1 (= 26.2.4-1ubuntu1~26.04.1+t510.3), mesa-libgallium (= 26.2.4-1ubuntu1~26.04.1+t510.3), libc6 (>= 2.38), libdrm2 (>= 2.4.134-3~), libexpat1 (>= 2.0.1), libwayland-client0 (>= 1.24.0), libx11-6, libx11-xcb1, libxcb-dri3-0 (>= 1.13), libxcb-present0, libxcb-randr0 (>= 1.3), libxcb-shm0, libxcb-xfixes0, libxcb1 (>= 1.6)
+Provides: libegl-vendor
+Filename: pool/main/l/libegl-mesa0/libegl-mesa0_26.2.4-1ubuntu1~26.04.1+t510.3_arm64.deb
+Size: 107924
+MD5sum: b91e5e7838c4f4f57fca0ec46aee8a4a
+SHA1: b7ff7b3f8df29a3d4283b795acb2bedb39a2a229
+SHA256: c7ce09909a80c54934d1194a6d98279efc150cc9cbf6de0bf8b9766e0102dd99
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: free implementation of the EGL API -- Mesa vendor library (SM-T510: G71 derivatives)
+ This package contains the EGL native platform graphics interface library.
+ EGL provides a platform-agnostic mechanism for creating rendering surfaces
+ for use with other graphics libraries, such as OpenGL|ES.
+ .
+ This package contains the Mesa vendor library for EGL.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: libegl-mesa0
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.4
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 435
+Depends: libgbm1 (= 26.2.4-1ubuntu1~26.04.1+t510.4), mesa-libgallium (= 26.2.4-1ubuntu1~26.04.1+t510.4), libc6 (>= 2.38), libdrm2 (>= 2.4.134-3~), libexpat1 (>= 2.0.1), libwayland-client0 (>= 1.24.0), libx11-6, libx11-xcb1, libxcb-dri3-0 (>= 1.13), libxcb-present0, libxcb-randr0 (>= 1.3), libxcb-shm0, libxcb-xfixes0, libxcb1 (>= 1.6)
+Provides: libegl-vendor
+Filename: pool/main/l/libegl-mesa0/libegl-mesa0_26.2.4-1ubuntu1~26.04.1+t510.4_arm64.deb
+Size: 107908
+MD5sum: d324a3e53dc402f2e4580d6f0b839587
+SHA1: f6894c8066f961867260ad38c941734d02a92d83
+SHA256: 3bcdd06c99f3bffdeaff71fd855db22b9b9a8d15328a4dbae60060f8341e4302
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: free implementation of the EGL API -- Mesa vendor library (SM-T510: G71 derivatives, AFBC)
+ This package contains the EGL native platform graphics interface library.
+ EGL provides a platform-agnostic mechanism for creating rendering surfaces
+ for use with other graphics libraries, such as OpenGL|ES.
+ .
+ This package contains the Mesa vendor library for EGL.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: libgbm-dev
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.1
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 73
+Depends: libgbm1 (= 26.2.4-1ubuntu1~26.04.1+t510.1)
+Filename: pool/main/l/libgbm-dev/libgbm-dev_26.2.4-1ubuntu1~26.04.1+t510.1_arm64.deb
+Size: 11708
+MD5sum: 1b76779abd3000581cc413c1f53a7622
+SHA1: 4463298b2cf2310c60f4dd39c76daac559bd4747
+SHA256: 68fc98c26545e12356d8f45615031d2b2b0b34f5769334421f1e5990cf5ed802
+Section: libdevel
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: generic buffer management API -- development files (SM-T510: G71 derivatives)
+ This package contains the GBM buffer management library.  It provides a
+ mechanism for allocating buffers for graphics rendering tied to Mesa.
+ .
+ GBM is intended to be used as a native platform for EGL on drm or openwfd.
+ .
+ This package provides the development environment for compiling programs
+ against the GBM library.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: libgbm-dev
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.3
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 73
+Depends: libgbm1 (= 26.2.4-1ubuntu1~26.04.1+t510.3)
+Filename: pool/main/l/libgbm-dev/libgbm-dev_26.2.4-1ubuntu1~26.04.1+t510.3_arm64.deb
+Size: 11708
+MD5sum: d13572338742d21eedbcf25d6956db87
+SHA1: fe0a02e5edfc3660789e3322e1f05ea62e28ccf0
+SHA256: 26f457a637058bb80a305c6f30380dab515b9c8a788f4bd7032bafe68995c1d9
+Section: libdevel
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: generic buffer management API -- development files (SM-T510: G71 derivatives)
+ This package contains the GBM buffer management library.  It provides a
+ mechanism for allocating buffers for graphics rendering tied to Mesa.
+ .
+ GBM is intended to be used as a native platform for EGL on drm or openwfd.
+ .
+ This package provides the development environment for compiling programs
+ against the GBM library.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: libgbm-dev
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.4
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 73
+Depends: libgbm1 (= 26.2.4-1ubuntu1~26.04.1+t510.4)
+Filename: pool/main/l/libgbm-dev/libgbm-dev_26.2.4-1ubuntu1~26.04.1+t510.4_arm64.deb
+Size: 11708
+MD5sum: 4ebedc6e18880669e0f8aaed47a9b636
+SHA1: 55b6a34f95fc4d9c992f3dc516673487354ab7d6
+SHA256: 70e84d03913f22375dfbd59202ee3818ab50383e2b8a6ba877765aecc82078d7
+Section: libdevel
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: generic buffer management API -- development files (SM-T510: G71 derivatives, AFBC)
+ This package contains the GBM buffer management library.  It provides a
+ mechanism for allocating buffers for graphics rendering tied to Mesa.
+ .
+ GBM is intended to be used as a native platform for EGL on drm or openwfd.
+ .
+ This package provides the development environment for compiling programs
+ against the GBM library.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: libgbm1
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.1
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 247
+Depends: mesa-libgallium (= 26.2.4-1ubuntu1~26.04.1+t510.1), libc6 (>= 2.38), libdrm2 (>= 2.4.134-3~), libexpat1 (>= 2.0.1)
+Filename: pool/main/l/libgbm1/libgbm1_26.2.4-1ubuntu1~26.04.1+t510.1_arm64.deb
+Size: 38168
+MD5sum: 37b3a3a3f38b48201158bd9df6e78e77
+SHA1: 9c34f0b94efe8e3d8d22a9e059f05c6f77c48c6e
+SHA256: c5e9a1130b035012bc40c8d1a226baaf8af47924d0eae6fa34a15f7b2cde7f49
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: generic buffer management API -- runtime (SM-T510: G71 derivatives)
+ This package contains the GBM buffer management library.  It provides a
+ mechanism for allocating buffers for graphics rendering tied to Mesa.
+ .
+ GBM is intended to be used as a native platform for EGL on drm or openwfd.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: libgbm1
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.3
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 247
+Depends: mesa-libgallium (= 26.2.4-1ubuntu1~26.04.1+t510.3), libc6 (>= 2.38), libdrm2 (>= 2.4.134-3~), libexpat1 (>= 2.0.1)
+Filename: pool/main/l/libgbm1/libgbm1_26.2.4-1ubuntu1~26.04.1+t510.3_arm64.deb
+Size: 38136
+MD5sum: d2d76f211796700526681f8c8c2bd31a
+SHA1: 142ca20f3a998f9e4fe221d0859bb269f02c4508
+SHA256: cfcb8a895062729917826dbf7ec3323cf1e06466603182d8ed19df4e6860136c
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: generic buffer management API -- runtime (SM-T510: G71 derivatives)
+ This package contains the GBM buffer management library.  It provides a
+ mechanism for allocating buffers for graphics rendering tied to Mesa.
+ .
+ GBM is intended to be used as a native platform for EGL on drm or openwfd.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: libgbm1
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.4
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 247
+Depends: mesa-libgallium (= 26.2.4-1ubuntu1~26.04.1+t510.4), libc6 (>= 2.38), libdrm2 (>= 2.4.134-3~), libexpat1 (>= 2.0.1)
+Filename: pool/main/l/libgbm1/libgbm1_26.2.4-1ubuntu1~26.04.1+t510.4_arm64.deb
+Size: 38120
+MD5sum: d0a4a21b0d99c4e19b60dc565e71b4f1
+SHA1: ec37b1d6e411cff21e3a0602298e3dfe215a08f5
+SHA256: 8f67deee30b4d3e631b2a3744768b419b2c7da5567437d154ba14981271d5a79
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: generic buffer management API -- runtime (SM-T510: G71 derivatives, AFBC)
+ This package contains the GBM buffer management library.  It provides a
+ mechanism for allocating buffers for graphics rendering tied to Mesa.
+ .
+ GBM is intended to be used as a native platform for EGL on drm or openwfd.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: libgl1-mesa-dri
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.1
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 269
+Depends: libgbm1 (= 26.2.4-1ubuntu1~26.04.1+t510.1), libvulkan1, libc6 (>= 2.34)
+Filename: pool/main/l/libgl1-mesa-dri/libgl1-mesa-dri_26.2.4-1ubuntu1~26.04.1+t510.1_arm64.deb
+Size: 26796
+MD5sum: fef553c724dc34f3f97e5976a84f11da
+SHA1: d1e15407b6dab8b2b0a20e625331751d68225efb
+SHA256: 637cb5de46eccd44f8db80b80e7a2e858e4e0f31be6a9098791e6f91ff907d9d
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: free implementation of the OpenGL API -- DRI modules (SM-T510: G71 derivatives)
+ This version of Mesa provides GLX and DRI capabilities: it is capable of
+ both direct and indirect rendering.  For direct rendering, it can use DRI
+ modules from the libgl1-mesa-dri package to accelerate drawing.
+ .
+ This package does not include the OpenGL library itself, only the DRI
+ modules for accelerating direct rendering.
+ .
+ For a complete description of Mesa, please look at the
+ libglx-mesa0 package.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: libgl1-mesa-dri
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.3
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 269
+Depends: libgbm1 (= 26.2.4-1ubuntu1~26.04.1+t510.3), libvulkan1, libc6 (>= 2.34)
+Filename: pool/main/l/libgl1-mesa-dri/libgl1-mesa-dri_26.2.4-1ubuntu1~26.04.1+t510.3_arm64.deb
+Size: 26792
+MD5sum: 546b61c657a6a4aa9736071412927467
+SHA1: 5ec83ca554b9450883779364ddf26df644d7c74c
+SHA256: adf2ea62f9e8c3a69af6be3ae6290c54ae715d9befcab22af82010579280e45a
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: free implementation of the OpenGL API -- DRI modules (SM-T510: G71 derivatives)
+ This version of Mesa provides GLX and DRI capabilities: it is capable of
+ both direct and indirect rendering.  For direct rendering, it can use DRI
+ modules from the libgl1-mesa-dri package to accelerate drawing.
+ .
+ This package does not include the OpenGL library itself, only the DRI
+ modules for accelerating direct rendering.
+ .
+ For a complete description of Mesa, please look at the
+ libglx-mesa0 package.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: libgl1-mesa-dri
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.4
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 269
+Depends: libgbm1 (= 26.2.4-1ubuntu1~26.04.1+t510.4), libvulkan1, libc6 (>= 2.34)
+Filename: pool/main/l/libgl1-mesa-dri/libgl1-mesa-dri_26.2.4-1ubuntu1~26.04.1+t510.4_arm64.deb
+Size: 26768
+MD5sum: 4f835832e10330248d793e7026a255a0
+SHA1: 2354bb02bef0435add2d99a0cc3640b2726a0644
+SHA256: 793054b498e59cf6e6dfea2c1c9a803794e9d8407166700b3967910e776f58c7
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: free implementation of the OpenGL API -- DRI modules (SM-T510: G71 derivatives, AFBC)
+ This version of Mesa provides GLX and DRI capabilities: it is capable of
+ both direct and indirect rendering.  For direct rendering, it can use DRI
+ modules from the libgl1-mesa-dri package to accelerate drawing.
+ .
+ This package does not include the OpenGL library itself, only the DRI
+ modules for accelerating direct rendering.
+ .
+ For a complete description of Mesa, please look at the
+ libglx-mesa0 package.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: libglx-mesa0
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.1
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 432
+Depends: libgl1-mesa-dri, mesa-libgallium (= 26.2.4-1ubuntu1~26.04.1+t510.1), libc6 (>= 2.38), libdrm2 (>= 2.4.134-3~), libexpat1 (>= 2.0.1), libx11-6 (>= 2:1.4.99.1), libx11-xcb1, libxcb-dri3-0, libxcb-glx0 (>= 1.8), libxcb-present0, libxcb-shm0, libxcb-xfixes0, libxcb1, libxext6, libxxf86vm1 (>= 1:1.1.4)
+Breaks: glx-diversions (<< 0.8.4~), libopengl-perl (<< 0.6704+dfsg-2)
+Provides: libglx-vendor
+Filename: pool/main/l/libglx-mesa0/libglx-mesa0_26.2.4-1ubuntu1~26.04.1+t510.1_arm64.deb
+Size: 102904
+MD5sum: 22ea23bad090eae10a4ebe6b29f1acc0
+SHA1: 1251c32514b65afb9ae275f90a449e3b022f1b1a
+SHA256: 20bb8fa5ed92d77b5d5b8f1c48e30d13795a8372a754ae3c4a58372793c24c9e
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: free implementation of the OpenGL API -- GLX vendor library (SM-T510: G71 derivatives)
+ Mesa is a 3-D graphics library with an API which is very similar to
+ that of OpenGL.  To the extent that Mesa utilizes the OpenGL command
+ syntax or state machine, it is being used with authorization from
+ Silicon Graphics, Inc.  However, the authors make no claim that Mesa
+ is in any way a compatible replacement for OpenGL or associated with
+ Silicon Graphics, Inc.
+ .
+ This version of Mesa provides GLX and DRI capabilities: it is capable of
+ both direct and indirect rendering.  For direct rendering, it can use DRI
+ modules from the libgl1-mesa-dri package to accelerate drawing.
+ .
+ This package does not include the modules themselves: these can be found
+ in the libgl1-mesa-dri package.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: libglx-mesa0
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.3
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 432
+Depends: libgl1-mesa-dri, mesa-libgallium (= 26.2.4-1ubuntu1~26.04.1+t510.3), libc6 (>= 2.38), libdrm2 (>= 2.4.134-3~), libexpat1 (>= 2.0.1), libx11-6 (>= 2:1.4.99.1), libx11-xcb1, libxcb-dri3-0, libxcb-glx0 (>= 1.8), libxcb-present0, libxcb-shm0, libxcb-xfixes0, libxcb1, libxext6, libxxf86vm1 (>= 1:1.1.4)
+Breaks: glx-diversions (<< 0.8.4~), libopengl-perl (<< 0.6704+dfsg-2)
+Provides: libglx-vendor
+Filename: pool/main/l/libglx-mesa0/libglx-mesa0_26.2.4-1ubuntu1~26.04.1+t510.3_arm64.deb
+Size: 102700
+MD5sum: 2bcfc430fa9c1a2ef79e185c4012b344
+SHA1: 33350f8989af5d5d5d106ba99517e5013e1ec416
+SHA256: 779c8a96c6a2da76c66d372a006c439ad5cacaa52314e9f499f786101b47f984
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: free implementation of the OpenGL API -- GLX vendor library (SM-T510: G71 derivatives)
+ Mesa is a 3-D graphics library with an API which is very similar to
+ that of OpenGL.  To the extent that Mesa utilizes the OpenGL command
+ syntax or state machine, it is being used with authorization from
+ Silicon Graphics, Inc.  However, the authors make no claim that Mesa
+ is in any way a compatible replacement for OpenGL or associated with
+ Silicon Graphics, Inc.
+ .
+ This version of Mesa provides GLX and DRI capabilities: it is capable of
+ both direct and indirect rendering.  For direct rendering, it can use DRI
+ modules from the libgl1-mesa-dri package to accelerate drawing.
+ .
+ This package does not include the modules themselves: these can be found
+ in the libgl1-mesa-dri package.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: libglx-mesa0
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.4
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 432
+Depends: libgl1-mesa-dri, mesa-libgallium (= 26.2.4-1ubuntu1~26.04.1+t510.4), libc6 (>= 2.38), libdrm2 (>= 2.4.134-3~), libexpat1 (>= 2.0.1), libx11-6 (>= 2:1.4.99.1), libx11-xcb1, libxcb-dri3-0, libxcb-glx0 (>= 1.8), libxcb-present0, libxcb-shm0, libxcb-xfixes0, libxcb1, libxext6, libxxf86vm1 (>= 1:1.1.4)
+Breaks: glx-diversions (<< 0.8.4~), libopengl-perl (<< 0.6704+dfsg-2)
+Provides: libglx-vendor
+Filename: pool/main/l/libglx-mesa0/libglx-mesa0_26.2.4-1ubuntu1~26.04.1+t510.4_arm64.deb
+Size: 102816
+MD5sum: 456f5711fcb98b8179153cbbe58e83f4
+SHA1: 3e8c5ba028a0c18b83684be22ee8595dec95e44a
+SHA256: cf2a51abbb9b7aca25830211b635c6285b858d13b483ad2ba26147c8c08f2697
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: free implementation of the OpenGL API -- GLX vendor library (SM-T510: G71 derivatives, AFBC)
+ Mesa is a 3-D graphics library with an API which is very similar to
+ that of OpenGL.  To the extent that Mesa utilizes the OpenGL command
+ syntax or state machine, it is being used with authorization from
+ Silicon Graphics, Inc.  However, the authors make no claim that Mesa
+ is in any way a compatible replacement for OpenGL or associated with
+ Silicon Graphics, Inc.
+ .
+ This version of Mesa provides GLX and DRI capabilities: it is capable of
+ both direct and indirect rendering.  For direct rendering, it can use DRI
+ modules from the libgl1-mesa-dri package to accelerate drawing.
+ .
+ This package does not include the modules themselves: these can be found
+ in the libgl1-mesa-dri package.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: libmutter-18-0
+Source: mutter
+Version: 50.1-0ubuntu2.6+t510.2
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 4678
+Depends: adwaita-icon-theme, gsettings-desktop-schemas (>= 40~alpha), mutter-common (>= 50~beta), mutter-common-bin (>= 49.0), libatk1.0-0t64 (>= 2.2.0), libc6 (>= 2.43), libcairo2 (>= 1.6.0), libcanberra0 (>= 0.2), libcolord2 (>= 1.4.5), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.119), libegl1, libeis1 (>= 1.5.0), libfribidi0 (>= 0.19.2), libgbm1 (>= 21.3.0~rc1), libgl1, libglib2.0-0t64 (>= 2.83.0), libglycin-2-0 (>= 2.0~beta.2), libgnome-desktop-4-2t64 (>= 3.17.92), libgraphene-1.0-0 (>= 1.10.0), libgudev-1.0-0 (>= 238), libharfbuzz0b (>= 0.6.0), libinput10 (>= 1.30.0), libjson-glib-1.0-0 (>= 1.5.2), liblcms2-2 (>= 2.6), libpango-1.0-0 (>= 1.45.5), libpangocairo-1.0-0 (>= 1.18.0), libpipewire-0.3-0t64 (>= 1.6.1), libpixman-1-0 (>= 0.11.2), libsoup-3.0-0 (>= 3.0.3), libstartup-notification0 (>= 0.11), libsystemd0 (>= 226), libudev1 (>= 183), libwacom9 (>= 2.0.0), libwayland-server0 (>= 1.24.0), libx11-6 (>= 2:1.7.0), libx11-xcb1, libxau6 (>= 1:1.0.11), libxcb-res0 (>= 1.10), libxcb1, libxcomposite1 (>= 1:0.4.6), libxcursor1 (>> 1.1.2), libxdamage1 (>= 1:1.1), libxext6, libxfixes3 (>= 1:6.0.0), libxi6 (>= 2:1.2.99.4), libxinerama1 (>= 2:1.1.4), libxkbcommon0 (>= 1.0.0), libxkbregistry0 (>= 1.0.0), libxrandr2 (>= 2:1.2.99.3)
+Breaks: gnome-kiosk (<< 50~rc~), gnome-shell (<< 50~rc~), xwayland (<< 2:23.1.0)
+Filename: pool/main/l/libmutter-18-0/libmutter-18-0_50.1-0ubuntu2.6+t510.2_arm64.deb
+Size: 1466554
+MD5sum: 37da3589581bbaf1d9c364d52b2b5114
+SHA1: 90713b71298e2b9c7a81f15a42a92f4152e6c29a
+SHA256: 1deb6ae5f10dde623afd15cfdc15ab13af15a1143693eeb4dda341b52f8a06b7
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mutter.gnome.org/
+Description: window manager library from the Mutter window manager
+ Mutter is a Wayland display server and X11 window manager and
+ compositor library. It contains functionality related to, among other
+ things, window management, window compositing, focus tracking, workspace
+ management, keybindings and monitor configuration.
+ .
+ Internally it uses a fork of Cogl, a hardware acceleration abstraction
+ library used to simplify usage of OpenGL pipelines, as well as a fork
+ of Clutter, a scene graph and user interface toolkit.
+ .
+ This package contains the window manager shared library, used by mutter
+ itself, and gnome-shell.
+Original-Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+
+Package: mesa-libgallium
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.1
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 24584
+Depends: libc6 (>= 2.43), libdrm-amdgpu1 (>= 2.4.134-3~), libdrm2 (>= 2.4.134-3~), libelf1t64 (>= 0.142), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), libllvm22 (>= 1:22.1.0), libsensors5 (>= 1:3.5.0), libstdc++6 (>= 11), libx11-xcb1, libxcb-dri3-0 (>= 1.13), libxcb-present0, libxcb-randr0, libxcb-sync1, libxcb-xfixes0, libxcb1 (>= 1.9.2), libxshmfence1, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4)
+Enhances: libva2
+Breaks: mesa-va-drivers (<< 25.2.8-3), mesa-vdpau-drivers (<< 25.2.8-3)
+Replaces: mesa-va-drivers (<< 25.2.8-3), mesa-vdpau-drivers (<< 25.2.8-3)
+Provides: libglapi-mesa, mesa-va-drivers, mesa-vdpau-drivers, va-driver
+Filename: pool/main/m/mesa-libgallium/mesa-libgallium_26.2.4-1ubuntu1~26.04.1+t510.1_arm64.deb
+Size: 4626028
+MD5sum: a31653b058eeabafa5a0fbeb69fbef29
+SHA1: a48c8dd6bb89cf8230159b7eb1aac8ffdf8950dd
+SHA256: 40e0071cd06dd6bf7f29854af532bcc2da479e91060c8127cb2caad1e3063045
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: shared infrastructure for Mesa drivers (SM-T510: G71 derivatives)
+ This package contains libgallium, a private library shared between
+ multiple Mesa drivers. This library is an implementation detail of Mesa
+ and should not be used directly by user code.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: mesa-libgallium
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.3
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 24564
+Depends: libc6 (>= 2.43), libdrm-amdgpu1 (>= 2.4.134-3~), libdrm2 (>= 2.4.134-3~), libelf1t64 (>= 0.142), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), libllvm22 (>= 1:22.1.0), libsensors5 (>= 1:3.5.0), libstdc++6 (>= 11), libx11-xcb1, libxcb-dri3-0 (>= 1.13), libxcb-present0, libxcb-randr0, libxcb-sync1, libxcb-xfixes0, libxcb1 (>= 1.9.2), libxshmfence1, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4)
+Enhances: libva2
+Breaks: mesa-va-drivers (<< 25.2.8-3), mesa-vdpau-drivers (<< 25.2.8-3)
+Replaces: mesa-va-drivers (<< 25.2.8-3), mesa-vdpau-drivers (<< 25.2.8-3)
+Provides: libglapi-mesa, mesa-va-drivers, mesa-vdpau-drivers, va-driver
+Filename: pool/main/m/mesa-libgallium/mesa-libgallium_26.2.4-1ubuntu1~26.04.1+t510.3_arm64.deb
+Size: 4622184
+MD5sum: 1a080243e662a97b075c6a5cafac00e8
+SHA1: 3fec66708f0e75e402b3f779460b50e5510e5b4b
+SHA256: 81c6345c945d004e258a172e8430bd1236dd0a81fe287510a62098679c17f612
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: shared infrastructure for Mesa drivers (SM-T510: G71 derivatives)
+ This package contains libgallium, a private library shared between
+ multiple Mesa drivers. This library is an implementation detail of Mesa
+ and should not be used directly by user code.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: mesa-libgallium
+Source: mesa
+Version: 26.2.4-1ubuntu1~26.04.1+t510.4
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 24572
+Depends: libc6 (>= 2.43), libdrm-amdgpu1 (>= 2.4.134-3~), libdrm2 (>= 2.4.134-3~), libelf1t64 (>= 0.142), libexpat1 (>= 2.0.1), libgcc-s1 (>= 3.0), libllvm22 (>= 1:22.1.0), libsensors5 (>= 1:3.5.0), libstdc++6 (>= 11), libx11-xcb1, libxcb-dri3-0 (>= 1.13), libxcb-present0, libxcb-randr0, libxcb-sync1, libxcb-xfixes0, libxcb1 (>= 1.9.2), libxshmfence1, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4)
+Enhances: libva2
+Breaks: mesa-va-drivers (<< 25.2.8-3), mesa-vdpau-drivers (<< 25.2.8-3)
+Replaces: mesa-va-drivers (<< 25.2.8-3), mesa-vdpau-drivers (<< 25.2.8-3)
+Provides: libglapi-mesa, mesa-va-drivers, mesa-vdpau-drivers, va-driver
+Filename: pool/main/m/mesa-libgallium/mesa-libgallium_26.2.4-1ubuntu1~26.04.1+t510.4_arm64.deb
+Size: 4621392
+MD5sum: c3ba06d8af84a1b054def983ee583746
+SHA1: f642065de6e2d1fc6313eb56abc8b1405a445926
+SHA256: 9dff6d673934c85bb20532ed091550cebe90881c617a88f025b6ade8c3851bfc
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://mesa3d.org/
+Description: shared infrastructure for Mesa drivers (SM-T510: G71 derivatives, AFBC)
+ This package contains libgallium, a private library shared between
+ multiple Mesa drivers. This library is an implementation detail of Mesa
+ and should not be used directly by user code.
+Original-Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+
+Package: resources
+Version: 1.10.2-0ubuntu3.1+t510.1
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 8595
+Depends: libadwaita-1-0 (>= 1.8), libc6 (>= 2.39), libcairo2 (>= 1.4.10), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.66), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.12.0), libsoup-3.0-0 (>= 3.0.3), dconf-gsettings-backend | gsettings-backend
+Filename: pool/main/r/resources/resources_1.10.2-0ubuntu3.1+t510.1_arm64.deb
+Size: 1972172
+MD5sum: 7126679410fc35251b28cf57b894da00
+SHA1: cd22538919b4275c3842bdfae9ffdae46e48c732
+SHA256: 6d386ab82ab275139c9597da3d4776dd6fcdc1b855164fc63940886ab7ebc964
+Section: gnome
+Priority: optional
+Homepage: https://apps.gnome.org/Resources/
+Description: Keep an eye on system resources
+ Resources allows you to check the utilization of your system resources and
+ control your running processes and apps. It's designed to be user-friendly
+ and feel right at home on a modern desktop by using GNOME's libadwaita.
+ .
+ Resources supports monitoring the following components:
+  - CPU
+  - Memory
+  - GPU
+  - Network Interfaces
+  - Storage Devices
+  - Batteries
+
+Package: t510-archive-keyring
+Version: 1
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 8
+Filename: pool/main/t/t510-archive-keyring/t510-archive-keyring_1_all.deb
+Size: 1568
+MD5sum: 9fe7aad07a8258096b7ba471a9d8bbfd
+SHA1: 3a0b1f3652739e476eef85dc0d331f01398583b0
+SHA256: 311351a23313320f4b546812fa8a9286b7d205966c1782f08ed6f8d6783ef1d4
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: apt source and signing key of the SM-T510 Ubuntu packages
+ The repository with t510-support and t510-kernel, and the key its
+ packages are signed with.
+
+Package: t510-archive-keyring
+Version: 2
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 12
+Filename: pool/main/t/t510-archive-keyring/t510-archive-keyring_2_all.deb
+Size: 2008
+MD5sum: 8e498008ab089c9983a7207dfa79666f
+SHA1: 221e433de8ddc868b7d6a0a3275484ba66dbaa09
+SHA256: 045546a4822910b76232dc5c82a77550f235a2bd5d0cad18d6ed7639d159a5a8
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: apt source and signing key of the SM-T510 Ubuntu packages
+ The repository with the tablet's packages (t510-support, t510-kernel,
+ t510-desktop and the rest), and the key its packages are signed with.
+ Version 2 only adds the copyright file.
+
+Package: t510-battery
+Version: 1.0.0
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 64
+Depends: python3, systemd
+Breaks: t510-desktop (<< 0.15.0~)
+Replaces: t510-desktop (<< 0.15.0~)
+Filename: pool/main/t/t510-battery/t510-battery_1.0.0_all.deb
+Size: 17340
+MD5sum: a402b166be281457c28cb40c0e1727c4
+SHA1: bf023951a91db8e3dc72e1bbd356d7988f363b04
+SHA256: afa2a6812f521e3bc5e53acba06a8a5c8848ef56e854300bb4bf21184e1a9486
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: battery use by app on the SM-T510 tablet (Settings > Battery)
+ A sample of the battery's and the apps' counters every 15 minutes of
+ awake time and at the screen's, the apps' and the charger's changes (a
+ user timer, and the shell's extension), and a13-battery-report, which
+ turns them into what used the battery: the screen, the apps, the
+ network. Settings shows its Battery page while this is installed. The
+ tablet's power figures (power_t510.py) with the phone port's code.
+ Up to 0.14.x part of t510-desktop.
+
+Package: t510-battery
+Version: 1.0.1
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 64
+Depends: python3, systemd
+Breaks: t510-desktop (<< 0.15.0~)
+Replaces: t510-desktop (<< 0.15.0~)
+Filename: pool/main/t/t510-battery/t510-battery_1.0.1_all.deb
+Size: 17336
+MD5sum: 26f2cc191c8f95d0b832aac7ce824dc7
+SHA1: 6842baa84726920531caec2826f61b08af23bc9c
+SHA256: cf1df5cffaa400c857e7fd442b89e0cea6f083386b8cc819d670c0d87f3bda6d
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: battery use by app on the SM-T510 tablet (Settings > Battery)
+ A sample of the battery's and the apps' counters every 15 minutes of
+ awake time and at the screen's, the apps' and the charger's changes (a
+ user timer, and the shell's extension), and a13-battery-report, which
+ turns them into what used the battery: the screen, the apps, the
+ network. Settings shows its Battery page while this is installed. The
+ tablet's power figures (power_t510.py) with the phone port's code.
+ Up to 0.14.x part of t510-desktop.
+
+Package: t510-battery
+Version: 1.0.2
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 64
+Depends: python3, systemd
+Breaks: t510-desktop (<< 0.15.0~)
+Replaces: t510-desktop (<< 0.15.0~)
+Filename: pool/main/t/t510-battery/t510-battery_1.0.2_all.deb
+Size: 17340
+MD5sum: 2445fd88a187640e82c1c117139d0486
+SHA1: ac6195c63317bcac75b721f4faf0481d72f16876
+SHA256: df7f9f9fb3e640cbd3d3877cef0e1228472b0d9ea6dbfa78a9b4057b9a955c13
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: battery use by app on the SM-T510 tablet (Settings > Battery)
+ A sample of the battery's and the apps' counters every 15 minutes of
+ awake time and at the screen's, the apps' and the charger's changes (a
+ user timer, and the shell's extension), and a13-battery-report, which
+ turns them into what used the battery: the screen, the apps, the
+ network. Settings shows its Battery page while this is installed. The
+ tablet's power figures (power_t510.py) with the phone port's code.
+ Up to 0.14.x part of t510-desktop.
+
+Package: t510-desktop
+Version: 1.0.0
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 80
+Depends: t510-support (>= 1.0.0), t510-shell (>= 1.0.0), t510-battery (>= 1.0.0), gdm3, gnome-shell, gnome-session, gnome-settings-daemon, gnome-control-center (>= 1:50.3-0ubuntu0.3+t510.1), gnome-control-center-data (>= 1:50.3-0ubuntu0.3+t510.1), gnome-keyring, libpam-gnome-keyring, iio-sensor-proxy, power-profiles-daemon, xdg-desktop-portal-gnome, nautilus, resources (>= 1.10.2-0ubuntu3.1+t510.1), gnome-shell-extension-prefs, fonts-cantarell, adwaita-icon-theme, numix-icon-theme-circle, ubuntu-wallpapers, dconf-cli, libmutter-18-0 (>= 50.1-0ubuntu2.6+t510.2), gir1.2-mutter-18 (>= 50.1-0ubuntu2.6+t510.2), python3-gi, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-good, gnome-snapshot (>= 50.0-0ubuntu1+t510.3), mesa-libgallium (>= 26.2.4-1ubuntu1~26.04.1+t510.1), ptyxis
+Filename: pool/main/t/t510-desktop/t510-desktop_1.0.0_all.deb
+Size: 14548
+MD5sum: d1a2b31a2ee682ff093be45ddea91e35
+SHA1: 2a9554cc26cd6d573df3996a4af0dfe498ed437f
+SHA256: d80f84fe56d880c330e0820f4e62952e10c2afee8786646f0d8d550edfe1769b
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: GNOME on the Samsung Galaxy Tab A 10.1 (2019, SM-T510)
+ GNOME Shell on Wayland with GDM, in place of Xfce with LightDM: the
+ desktop's packages (our builds of mutter, Settings with the phone port's
+ pages, GNOME Snapshot for the tablet's cameras and Resources; Ptyxis as
+ the terminal, as on the phone port), GTK drawing with the GPU on our
+ build of Mesa (shader derivatives on the Mali-G71), the session's
+ memory and CPU settings, the display layout, the PIN's rules,
+ the icon theme, and the tablet's modules: its interface (t510-shell, the
+ extension a13-phone@a13 with the lock screen's backgrounds of
+ t510-wallpaper) and the battery's use by app (t510-battery).
+ Its defaults: scale 5/3, the screen off after 3 minutes, rotation by a
+ button.
+
+Package: t510-desktop
+Version: 1.0.1
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 80
+Depends: t510-support (>= 1.0.1), t510-shell (>= 1.0.1), t510-battery (>= 1.0.1), gdm3, gnome-shell, gnome-session, gnome-settings-daemon, gnome-control-center (>= 1:50.3-0ubuntu0.3+t510.1), gnome-control-center-data (>= 1:50.3-0ubuntu0.3+t510.1), gnome-keyring, libpam-gnome-keyring, iio-sensor-proxy, power-profiles-daemon, xdg-desktop-portal-gnome, nautilus, resources (>= 1.10.2-0ubuntu3.1+t510.1), gnome-shell-extension-prefs, fonts-cantarell, adwaita-icon-theme, numix-icon-theme-circle, ubuntu-wallpapers, dconf-cli, libmutter-18-0 (>= 50.1-0ubuntu2.6+t510.2), gir1.2-mutter-18 (>= 50.1-0ubuntu2.6+t510.2), python3-gi, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-good, gnome-snapshot (>= 50.0-0ubuntu1+t510.3), mesa-libgallium (>= 26.2.4-1ubuntu1~26.04.1+t510.3), ptyxis
+Filename: pool/main/t/t510-desktop/t510-desktop_1.0.1_all.deb
+Size: 14552
+MD5sum: deb230e296537bd0270eb4b189330a3a
+SHA1: 4d585cb4531a83c2e8b932effca3da77dfeee991
+SHA256: 3adb7ce75c4edd53944dbca67dcbbac8cf49c73668d49e7fb48e9e0a3360268e
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: GNOME on the Samsung Galaxy Tab A 10.1 (2019, SM-T510)
+ GNOME Shell on Wayland with GDM, in place of Xfce with LightDM: the
+ desktop's packages (our builds of mutter, Settings with the phone port's
+ pages, GNOME Snapshot for the tablet's cameras and Resources; Ptyxis as
+ the terminal, as on the phone port), GTK drawing with the GPU on our
+ build of Mesa (shader derivatives on the Mali-G71), the session's
+ memory and CPU settings, the display layout, the PIN's rules,
+ the icon theme, and the tablet's modules: its interface (t510-shell, the
+ extension a13-phone@a13 with the lock screen's backgrounds of
+ t510-wallpaper) and the battery's use by app (t510-battery).
+ Its defaults: scale 5/3, the screen off after 3 minutes, rotation by a
+ button.
+
+Package: t510-desktop
+Version: 1.0.2
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 80
+Depends: t510-support (>= 1.0.2), t510-shell (>= 1.0.2), t510-battery (>= 1.0.2), gdm3, gnome-shell, gnome-session, gnome-settings-daemon, gnome-control-center (>= 1:50.3-0ubuntu0.3+t510.1), gnome-control-center-data (>= 1:50.3-0ubuntu0.3+t510.1), gnome-keyring, libpam-gnome-keyring, iio-sensor-proxy, power-profiles-daemon, xdg-desktop-portal-gnome, nautilus, resources (>= 1.10.2-0ubuntu3.1+t510.1), gnome-shell-extension-prefs, fonts-cantarell, adwaita-icon-theme, numix-icon-theme-circle, ubuntu-wallpapers, dconf-cli, libmutter-18-0 (>= 50.1-0ubuntu2.6+t510.2), gir1.2-mutter-18 (>= 50.1-0ubuntu2.6+t510.2), python3-gi, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gnome-snapshot (>= 50.0-0ubuntu1+t510.3), gstreamer1.0-libcamera, libcamera0.7 (>= 0.7.0-1ubuntu2+t510.8), libcamera-ipa (>= 0.7.0-1ubuntu2+t510.8), libspa-0.2-libcamera, mesa-libgallium (>= 26.2.4-1ubuntu1~26.04.1+t510.4), ptyxis
+Filename: pool/main/t/t510-desktop/t510-desktop_1.0.2_all.deb
+Size: 14608
+MD5sum: 577cdab68924188a33fd1641c952ac50
+SHA1: 0bf98123a622eaeb808346955a9146657c8cc655
+SHA256: 0face3791e6dd973b1f8793ee9212834cdbb24b86ff1b67b7ddf362110703f51
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: GNOME on the Samsung Galaxy Tab A 10.1 (2019, SM-T510)
+ GNOME Shell on Wayland with GDM, in place of Xfce with LightDM: the
+ desktop's packages (our builds of mutter, Settings with the phone port's
+ pages, GNOME Snapshot for the tablet's cameras on our build of
+ libcamera, and Resources; Ptyxis as the terminal, as on the phone port),
+ GTK drawing with the GPU on our
+ build of Mesa (shader derivatives on the Mali-G71), the session's
+ memory and CPU settings, the display layout, the PIN's rules,
+ the icon theme, and the tablet's modules: its interface (t510-shell, the
+ extension a13-phone@a13 with the lock screen's backgrounds of
+ t510-wallpaper) and the battery's use by app (t510-battery).
+ Its defaults: scale 5/3, the screen off after 3 minutes, rotation by a
+ button.
+
+Package: t510-face
+Version: 1.0.0
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 276
+Depends: dbus, gir1.2-glib-2.0, gir1.2-gstreamer-1.0, gstreamer1.0-libcamera, gstreamer1.0-plugins-base, libc6, libgcc-s1, libopencv-calib3d410 (>= 4.10.0+dfsg-7ubuntu5), libopencv-core410 (>= 4.10.0+dfsg-7ubuntu5), libopencv-imgproc410 (>= 4.10.0+dfsg-7ubuntu5), libopencv-objdetect410 (>= 4.10.0+dfsg-7ubuntu5), libopencv-video410 (>= 4.10.0+dfsg-7ubuntu5), libstdc++6, polkitd, python3, python3-gi, t510-desktop
+Filename: pool/main/t/t510-face/t510-face_1.0.0_arm64.deb
+Size: 71544
+MD5sum: 1be658194a0418fe8846a9463a0629ce
+SHA1: 16c82950d2be25f4807be5c02a42b0bfb56f22bf
+SHA256: f18ff03945085f950887633364da1cfa8fd69392d342dab4ea6c861a7b1d3694
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: face unlock for the tablet's lock screen (a13-faced)
+ The front camera checks the face at the GNOME lock screen of the Samsung
+ Galaxy Tab A 10.1 (SM-T510): a13-faced (org.a13.Face on the system bus),
+ its OpenCV engine, the PAM step that lets a face unlock follow an accepted
+ password, the polkit rules. The two AI models (an ONNX face detector for
+ OpenCV's FaceDetectorYN and an ONNX face recognizer for FaceRecognizerSF)
+ are not part of it: the person adds them (a13-face-models). No image is
+ ever stored, only the enrolled faces' descriptions, in /var/lib/a13-face.
+
+Package: t510-face
+Version: 1.0.1
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 276
+Depends: dbus, gir1.2-glib-2.0, gir1.2-gstreamer-1.0, gstreamer1.0-libcamera, gstreamer1.0-plugins-base, libc6, libgcc-s1, libopencv-calib3d410 (>= 4.10.0+dfsg-7ubuntu5), libopencv-core410 (>= 4.10.0+dfsg-7ubuntu5), libopencv-imgproc410 (>= 4.10.0+dfsg-7ubuntu5), libopencv-objdetect410 (>= 4.10.0+dfsg-7ubuntu5), libopencv-video410 (>= 4.10.0+dfsg-7ubuntu5), libstdc++6, polkitd, python3, python3-gi, t510-desktop
+Filename: pool/main/t/t510-face/t510-face_1.0.1_arm64.deb
+Size: 71544
+MD5sum: 216ee2785351c10c6708343b6a9336d5
+SHA1: 7e94681c4dbf0e73b89dea469f1ad1771b20200e
+SHA256: 83927ab3cb622e80a920964e975947fd741bdaa60b7c5c015a05d56c06b88330
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: face unlock for the tablet's lock screen (a13-faced)
+ The front camera checks the face at the GNOME lock screen of the Samsung
+ Galaxy Tab A 10.1 (SM-T510): a13-faced (org.a13.Face on the system bus),
+ its OpenCV engine, the PAM step that lets a face unlock follow an accepted
+ password, the polkit rules. The two AI models (an ONNX face detector for
+ OpenCV's FaceDetectorYN and an ONNX face recognizer for FaceRecognizerSF)
+ are not part of it: the person adds them (a13-face-models). No image is
+ ever stored, only the enrolled faces' descriptions, in /var/lib/a13-face.
+
+Package: t510-face
+Version: 1.0.2
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 228
+Depends: dbus, gir1.2-glib-2.0, gir1.2-gstreamer-1.0, gstreamer1.0-libcamera, gstreamer1.0-plugins-base, libc6, libgcc-s1, libopencv-calib3d410 (>= 4.10.0+dfsg-7ubuntu5), libopencv-core410 (>= 4.10.0+dfsg-7ubuntu5), libopencv-imgproc410 (>= 4.10.0+dfsg-7ubuntu5), libopencv-objdetect410 (>= 4.10.0+dfsg-7ubuntu5), libopencv-video410 (>= 4.10.0+dfsg-7ubuntu5), libstdc++6, polkitd, python3, python3-gi, t510-desktop
+Filename: pool/main/t/t510-face/t510-face_1.0.2_arm64.deb
+Size: 57604
+MD5sum: c5730cf660324bf057129993b85c2621
+SHA1: 410be9dc89a03b8a01c533aa145ea99c27d0302f
+SHA256: 3a47d7b7462fae3cc20efb952b9f2ca2a89f7f9d96235449b01674ae6792712d
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: face unlock for the tablet's lock screen (a13-faced)
+ The front camera checks the face at the GNOME lock screen of the Samsung
+ Galaxy Tab A 10.1 (SM-T510): a13-faced (org.a13.Face on the system bus),
+ its OpenCV engine, the PAM step that lets a face unlock follow an accepted
+ password, the polkit rules. The two AI models (an ONNX face detector for
+ OpenCV's FaceDetectorYN and an ONNX face recognizer for FaceRecognizerSF)
+ are not part of it: the person adds them (a13-face-models). No image is
+ ever stored, only the enrolled faces' descriptions, in /var/lib/a13-face.
+
+Package: t510-kernel
+Version: 7.3.0+103.2
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 23100
+Depends: python3
+Filename: pool/main/t/t510-kernel/t510-kernel_7.3.0+103.2_arm64.deb
+Size: 8072996
+MD5sum: d4fa0442c2977856db668ca90b8bf836
+SHA1: 3516ad8868fd7ae465a886deaf465a24d93b9ab3
+SHA256: 4b6a55fbc3a08cc49277b89cdc59c152e9e0741df3f67b20c7049cc89f38a904
+Section: kernel
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: Linux kernel for the Samsung Galaxy Tab A 10.1 (2019, SM-T510)
+ Linux 7.3.0 with the SM-T510 patches, build #103, as a boot image
+ (kernel, device tree, initramfs). Installing it writes the image to the
+ BOOT partition with t510-boot-image, which keeps in /var/lib/t510 the
+ image BOOT held and the last one that came up (confirmed two minutes
+ into a boot); "t510-boot-image rollback" writes that one back. First the
+ RECOVERY partition gets a kernel that came up on this tablet, the spare
+ that Volume Up + Power starts when a new kernel does not; BOOT is written
+ only once it holds one (Samsung's recovery is kept in /var/lib/t510).
+ The new kernel starts with the next boot.
+
+Package: t510-kernel
+Version: 7.3.0+104
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 23100
+Depends: python3
+Filename: pool/main/t/t510-kernel/t510-kernel_7.3.0+104_arm64.deb
+Size: 8073592
+MD5sum: 57a06406651d502c07859ccfd6becd80
+SHA1: 61eafcc5444936e14a92bea0777027402dcb9af1
+SHA256: 7ee62aeff35aafbff5cb8935c6dc82eb3a1b57cfcac3cee06aec215f9912e26d
+Section: kernel
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: Linux kernel for the Samsung Galaxy Tab A 10.1 (2019, SM-T510)
+ Linux 7.3.0 with the SM-T510 patches, build #104, as a boot image
+ (kernel, device tree, initramfs). Installing it writes the image to the
+ BOOT partition with t510-boot-image, which keeps in /var/lib/t510 the
+ image BOOT held and the last one that came up (confirmed two minutes
+ into a boot); "t510-boot-image rollback" writes that one back. First the
+ RECOVERY partition gets a kernel that came up on this tablet, the spare
+ that Volume Up + Power starts when a new kernel does not; BOOT is written
+ only once it holds one (Samsung's recovery is kept in /var/lib/t510).
+ The new kernel starts with the next boot.
+
+Package: t510-shell
+Version: 1.0.0
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 1728
+Depends: gnome-shell, python3, python3-gi, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-good, dbus, polkitd, t510-wallpaper (>= 2)
+Recommends: t510-words-ru (>= 1)
+Breaks: t510-desktop (<< 0.15.0~)
+Replaces: t510-desktop (<< 0.15.0~)
+Filename: pool/main/t/t510-shell/t510-shell_1.0.0_all.deb
+Size: 310172
+MD5sum: 5ae8920227fc24983dbb2b7c361a2bfa
+SHA1: 5bd1d4b2bb29f696bd63982a5f8ca883aa040735
+SHA256: c4523eb818e9c9898d010005412007bd47d25b5ec57eb39b2b66acf21c5ee02c
+Section: gnome
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: the tablet's interface on GNOME Shell (the extension a13-phone@a13)
+ The extension a13-phone@a13 of the Galaxy A13 port, the tablet's copy
+ (desktop/extension, its source commit in SOURCE), set up for a 10" screen
+ in portrait and landscape: swipes, a lock screen with a PIN pad and its
+ own moving backgrounds, the power key, the on-screen keyboard (its word
+ suggestions come with t510-words-ru), the top bar and its stats panel,
+ ordinary windows. With its settings' schemas, the tablet's defaults for
+ them, its Russian translation, the stats panel's root helper
+ (a13-gpu-top: the GPU's load and the apps on it) and a13-wallpaper-import
+ (a person's video or picture for the lock screen).
+ Up to 0.14.x part of t510-desktop.
+
+Package: t510-shell
+Version: 1.0.1
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 1728
+Depends: gnome-shell, python3, python3-gi, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-good, dbus, polkitd, t510-wallpaper (>= 2)
+Recommends: t510-words-ru (>= 1)
+Breaks: t510-desktop (<< 0.15.0~)
+Replaces: t510-desktop (<< 0.15.0~)
+Filename: pool/main/t/t510-shell/t510-shell_1.0.1_all.deb
+Size: 310192
+MD5sum: 8431866edb6499189c722bc232883bd2
+SHA1: 03912bd8682f5b70f269874092d60bf0f0a91ddd
+SHA256: 3d1909697f357af71e6d2a84cca6b29548b0cfdba776f5dc788c3e36f71af0b3
+Section: gnome
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: the tablet's interface on GNOME Shell (the extension a13-phone@a13)
+ The extension a13-phone@a13 of the Galaxy A13 port, the tablet's copy
+ (desktop/extension, its source commit in SOURCE), set up for a 10" screen
+ in portrait and landscape: swipes, a lock screen with a PIN pad and its
+ own moving backgrounds, the power key, the on-screen keyboard (its word
+ suggestions come with t510-words-ru), the top bar and its stats panel,
+ ordinary windows. With its settings' schemas, the tablet's defaults for
+ them, its Russian translation, the stats panel's root helper
+ (a13-gpu-top: the GPU's load and the apps on it) and a13-wallpaper-import
+ (a person's video or picture for the lock screen).
+ Up to 0.14.x part of t510-desktop.
+
+Package: t510-shell
+Version: 1.0.2
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 1736
+Depends: gnome-shell, python3, python3-gi, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-good, dbus, polkitd, t510-wallpaper (>= 2)
+Recommends: t510-words-ru (>= 1)
+Breaks: t510-desktop (<< 0.15.0~)
+Replaces: t510-desktop (<< 0.15.0~)
+Filename: pool/main/t/t510-shell/t510-shell_1.0.2_all.deb
+Size: 311152
+MD5sum: c44e651419ab3f268e11b1d143305bad
+SHA1: b7e67748349234a64f270fcc35522d94b06df216
+SHA256: 90465d5276d5099b62caebc48cba4ecbc692f4c9b7f6f6c3eced5d08c733b25d
+Section: gnome
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: the tablet's interface on GNOME Shell (the extension a13-phone@a13)
+ The extension a13-phone@a13 of the Galaxy A13 port, the tablet's copy
+ (desktop/extension, its source commit in SOURCE), set up for a 10" screen
+ in portrait and landscape: swipes, a lock screen with a PIN pad and its
+ own moving backgrounds, the power key, the on-screen keyboard (its word
+ suggestions come with t510-words-ru), the top bar and its stats panel,
+ ordinary windows. With its settings' schemas, the tablet's defaults for
+ them, its Russian translation, the stats panel's root helper
+ (a13-gpu-top: the GPU's load and the apps on it) and a13-wallpaper-import
+ (a person's video or picture for the lock screen).
+ Up to 0.14.x part of t510-desktop.
+
+Package: t510-support
+Version: 1.0.0
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 272
+Depends: gstreamer1.0-libcamera, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, hunspell-en-us, libc6, libcamera-ipa (>= 0.7.0-1ubuntu2+t510.8), libcamera0.7 (>= 0.7.0-1ubuntu2+t510.8), libgstreamer1.0-0, libgtk-3-0t64, libspa-0.2-libcamera, libsystemd0, pipewire-bin, python3, systemd-oomd, t510-archive-keyring, t510-updates (>= 1.0.0)
+Recommends: t510-kernel
+Filename: pool/main/t/t510-support/t510-support_1.0.0_arm64.deb
+Size: 33084
+MD5sum: 4d3bffdbeb9003525475b1a7188237f1
+SHA1: 12c392919e9ea88636e69ac5344f60801dbee44a
+SHA256: 191e04f0a67b43304b20da9bb5c29c63d19fe489a1343e4202e166f0771d6efd
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: Ubuntu on the Samsung Galaxy Tab A 10.1 (2019, SM-T510)
+ The tablet's services, udev rules and settings: USB networking, display,
+ audio, firmware from the VENDOR partition, the power key's settings,
+ memory and swap. On a tablet that still runs Xfce it installs GNOME in
+ its place once (t510-desktop, without the packages GNOME only
+ recommends); from 0.15.0 it has no settings for Xfce, LightDM or
+ Onboard.
+
+Package: t510-support
+Version: 1.0.1
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 272
+Depends: gstreamer1.0-libcamera, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, hunspell-en-us, libc6, libcamera-ipa (>= 0.7.0-1ubuntu2+t510.8), libcamera0.7 (>= 0.7.0-1ubuntu2+t510.8), libgstreamer1.0-0, libgtk-3-0t64, libspa-0.2-libcamera, libsystemd0, pipewire-bin, python3, systemd-oomd, t510-archive-keyring, t510-updates (>= 1.0.1)
+Recommends: t510-kernel
+Filename: pool/main/t/t510-support/t510-support_1.0.1_arm64.deb
+Size: 33088
+MD5sum: 1064c20543214fd443140d046f4babd5
+SHA1: 72efc592a8b41745293f1eaf0c2ed637f7fdf5b6
+SHA256: d910222b1432a13e4f1b45dd3af54ff023f0271f36c4cd744b96a80e005334b5
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: Ubuntu on the Samsung Galaxy Tab A 10.1 (2019, SM-T510)
+ The tablet's services, udev rules and settings: USB networking, display,
+ audio, firmware from the VENDOR partition, the power key's settings,
+ memory and swap. On a tablet that still runs Xfce it installs GNOME in
+ its place once (t510-desktop, without the packages GNOME only
+ recommends); from 0.15.0 it has no settings for Xfce, LightDM or
+ Onboard.
+
+Package: t510-support
+Version: 1.0.2
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 276
+Depends: hunspell-en-us, libc6, libgtk-3-0t64, libsystemd0, pipewire-bin, python3, systemd-oomd, t510-archive-keyring, t510-updates (>= 1.0.2)
+Recommends: t510-kernel
+Filename: pool/main/t/t510-support/t510-support_1.0.2_arm64.deb
+Size: 33444
+MD5sum: 0b1189627188d0133a26391bafbdb7d0
+SHA1: e8ecc11cf531235374f67a11e0389da25257d38a
+SHA256: 1591614ef5957045d05ce1413b8836498b2b7459d2cf5323d712f087a74ae9c0
+Section: misc
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: Ubuntu on the Samsung Galaxy Tab A 10.1 (2019, SM-T510)
+ The tablet's services, udev rules and settings: USB networking, display,
+ audio, firmware from the VENDOR partition, the power key's settings,
+ memory and swap. On a tablet that still runs Xfce it installs GNOME in
+ its place once (t510-desktop, without the packages GNOME only
+ recommends); from 0.15.0 it has no settings for Xfce, LightDM or
+ Onboard.
+
+Package: t510-updates
+Version: 1.0.0
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 64
+Depends: apt, unattended-upgrades, powermgmt-base, python3, zstd, network-manager, systemd
+Filename: pool/main/t/t510-updates/t510-updates_1.0.0_all.deb
+Size: 11740
+MD5sum: 0a9e01f59ff23e358491cc28523c61c6
+SHA1: 26fad598348deba1277b86903ee454a9394e73ec
+SHA256: 4d90c1f03f370e9af89f4f2d20b564e23b7778b457eadae100cc9d5602df4699
+Section: admin
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: automatic updates of the SM-T510 tablet, as on the phone port
+ Updates install by themselves while the tablet is on the charger and not
+ on a metered connection: Ubuntu's security updates and every update of
+ this project (unattended-upgrades with the project's repository among its
+ origins), never a restart. Before each run the package versions and /etc
+ are kept (a13-update-snapshot); "sudo a13-updates" shows what changed and
+ goes back. A new install takes the updates once, the first time it is
+ online (a13-first-update). Ubuntu's update notifier no longer starts with
+ GNOME. The mechanism is the SM-A137F phone port's, the same files.
+
+Package: t510-updates
+Version: 1.0.1
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 64
+Depends: apt, unattended-upgrades, powermgmt-base, python3, zstd, network-manager, systemd
+Filename: pool/main/t/t510-updates/t510-updates_1.0.1_all.deb
+Size: 11748
+MD5sum: ffd67998b9723d7495fc8e079056eac2
+SHA1: a4d7bf83a5e8436f7d1a4ac213d06626eadb5734
+SHA256: 1c385d58bd565f2c9a723b91de9f057dfa484ee586e53502d759dfc8111c09db
+Section: admin
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: automatic updates of the SM-T510 tablet, as on the phone port
+ Updates install by themselves while the tablet is on the charger and not
+ on a metered connection: Ubuntu's security updates and every update of
+ this project (unattended-upgrades with the project's repository among its
+ origins), never a restart. Before each run the package versions and /etc
+ are kept (a13-update-snapshot); "sudo a13-updates" shows what changed and
+ goes back. A new install takes the updates once, the first time it is
+ online (a13-first-update). Ubuntu's update notifier no longer starts with
+ GNOME. The mechanism is the SM-A137F phone port's, the same files.
+
+Package: t510-updates
+Version: 1.0.2
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 64
+Depends: apt, unattended-upgrades, powermgmt-base, python3, zstd, network-manager, systemd
+Filename: pool/main/t/t510-updates/t510-updates_1.0.2_all.deb
+Size: 11744
+MD5sum: c61269dd9b8309bd9ea735f654dc2854
+SHA1: de7936e1a7c56dcc078fd3489c7bfa72b40a7650
+SHA256: 4d6b16c2eaf34403eb2ae80163df5d1cf89ceef60efeea163f04542700ff8fa9
+Section: admin
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: automatic updates of the SM-T510 tablet, as on the phone port
+ Updates install by themselves while the tablet is on the charger and not
+ on a metered connection: Ubuntu's security updates and every update of
+ this project (unattended-upgrades with the project's repository among its
+ origins), never a restart. Before each run the package versions and /etc
+ are kept (a13-update-snapshot); "sudo a13-updates" shows what changed and
+ goes back. A new install takes the updates once, the first time it is
+ online (a13-first-update). Ubuntu's update notifier no longer starts with
+ GNOME. The mechanism is the SM-A137F phone port's, the same files.
+
+Package: t510-wallpaper
+Version: 2
+Architecture: all
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 49176
+Breaks: t510-desktop (<< 0.15.0~)
+Replaces: t510-desktop (<< 0.15.0~)
+Filename: pool/main/t/t510-wallpaper/t510-wallpaper_2_all.deb
+Size: 11680644
+MD5sum: 822a9782b3088943e2e2177dbc565bb9
+SHA1: cd9f8cdf854f18b110271ec56d5b992bfa02914c
+SHA256: 34d8610e2aafd0c7db6884f04467aa6dc821101ea1340fb7ee9eab3d2090d91e
+Section: graphics
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: the lock screen's own backgrounds for the SM-T510 tablet
+ The moving loops (ripples, mist) and the still picture of the lock
+ screen of the a13-phone@a13 extension, made from numbers by
+ desktop/a13-wallpaper-loops (no photo, no video of anyone). Its own
+ version, raised only when the loops change, so that an update of the
+ rest does not download them again.
+ Up to 0.14.x part of t510-desktop.
+
+Package: t510-words-ru
+Version: 1
+Architecture: arm64
+Maintainer: chelovechishee <261262090+chelovechishee@users.noreply.github.com>
+Installed-Size: 24624
+Depends: libc6, libsystemd0, dbus-user-session
+Filename: pool/main/t/t510-words-ru/t510-words-ru_1_arm64.deb
+Size: 10382772
+MD5sum: 48a9a89d998458899c37603fff9633b6
+SHA1: 91fc0ab6928d18682f43383e359f0f299bc544bb
+SHA256: fc2aeab10f13d1950873eb963bb8b0aeab52dd30885594eb78941c179ee078eb
+Section: text
+Priority: optional
+Homepage: https://github.com/chelovechishee/sm-t510-ubuntu
+Description: the on-screen keyboard's word suggestions, Russian and English
+ Word suggestions over the keys, next-word prediction and typo correction
+ for the on-screen keyboard of the extension a13-phone@a13 (t510-shell):
+ the phone port's engine a13-words, the tablet's copy (words/phone, its
+ source commit in words/SOURCE), built for the tablet's Cortex-A73/A53,
+ with its word list of 200 000 Russian and 30 000 English words. A user
+ service of the session, started by D-Bus on the keyboard's first call;
+ it exits after 15 idle minutes. No neural network, no network access;
+ the only thing kept of what is typed is word counts, in
+ ~/.local/share/a13-words/learned.txt. The word list is CC BY-SA 4.0
+ (/usr/share/doc/t510-words-ru). Its own version, raised only when the
+ engine or the list changes, so that an update of the rest does not
+ download its 25 MB again.
+
